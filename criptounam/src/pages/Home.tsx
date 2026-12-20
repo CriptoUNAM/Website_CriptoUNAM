@@ -1,6 +1,7 @@
 import React, { useState, useCallback, useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { IMAGES } from '../constants/images'
+import RecapHero from '../components/RecapHero'
 import { handleRegistration, handleNewsletterSubscription } from '../api/telegram'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { 
@@ -640,13 +641,8 @@ const Home = () => {
 
 
 
-      {/* Hero principal */}
-      <section className="section" style={{display:'flex', flexDirection:'column', alignItems:'center', justifyContent:'center', minHeight:'60vh', textAlign:'center', paddingTop:60}}>
-        <img src={IMAGES?.LOGO} alt="CriptoUNAM" className="logo-hero" style={{marginBottom:24}} />
-        <h1 style={{fontFamily:'Orbitron', fontSize:'2.5rem', color:'#D4AF37', marginBottom:12}}>Bienvenido a CriptoUNAM</h1>
-        <p style={{color:'#E0E0E0', fontSize:'1.2rem', marginBottom:24}}>La comunidad universitaria líder en blockchain, criptomonedas y Web3 en México.</p>
-        <Link to="/cursos" className="primary-button" style={{fontSize:'1.1rem', borderRadius:18, padding:'0.8rem 2.2rem'}}>Explora los cursos</Link>
-      </section>
+      {/* Hero principal: portada del recap 2026 */}
+      <RecapHero />
 
       {/* ¿Por qué CriptoUNAM? */}
       <section className="section" style={{background:'rgba(26,26,26,0.7)', borderRadius:18, maxWidth:900, margin:'0 auto 2.5rem auto', boxShadow:'0 4px 24px #1E3A8A22'}}>

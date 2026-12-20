@@ -15,7 +15,8 @@ import {
   faWallet,
   faPlus,
   faNewspaper,
-  faCalendarPlus
+  faCalendarPlus,
+  faStar
 } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 
@@ -141,6 +142,7 @@ const Navbar = () => {
     { path: '/comunidad', icon: faUsers, label: 'Comunidad' },
     { path: '/newsletter', icon: faEnvelope, label: 'Newsletter' },
     { path: '/juegos', icon: faGamepad, label: 'Juegos' },
+    { path: '/recap', icon: faStar, label: 'Recap 2026' },
   ]
 
   const isActiveRoute = (path: string) => {

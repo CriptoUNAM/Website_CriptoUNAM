@@ -12,6 +12,7 @@ import Newsletter from './pages/Newsletter'
 import NewsletterEntry from './pages/NewsletterEntry'
 import Juegos from './pages/Juegos'
 import JuegoIndividual from './pages/JuegoIndividual'
+import Recap from './pages/Recap'
 import { WalletProvider } from './context/WalletContext'
 import './styles/global.css'
 
@@ -61,6 +62,7 @@ const App = () => {
             <Route path="/registro-curso/:id" element={<RegistroCurso />} />
             <Route path="/juegos" element={<Juegos />} />
             <Route path="/juegos/:id" element={<JuegoIndividual />} />
+            <Route path="/recap" element={<Recap />} />
           </Routes>
         </main>
           <Footer />
